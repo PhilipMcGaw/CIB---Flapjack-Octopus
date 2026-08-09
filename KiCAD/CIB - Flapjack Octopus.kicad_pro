@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [],
@@ -709,6 +725,78 @@
       "/VM-": [
         "PCBway min 1 oz "
       ],
+      "Net-(D10-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D11-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D12-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D13-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D14-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D15-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D16-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D17-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D18-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D19-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D20-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D21-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D22-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D23-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D24-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D25-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D26-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D27-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D28-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D29-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D30-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D7-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D8-K)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(D9-K)": [
+        "PCBway min 1 oz "
+      ],
       "Net-(JP11-B)": [
         "PCBway min 1 oz "
       ],
@@ -725,6 +813,78 @@
         "PCBway min 1 oz "
       ],
       "Net-(JP9-B)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R10-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R11-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R12-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R13-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R14-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R15-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R16-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R17-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R18-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R19-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R20-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R21-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R22-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R23-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R24-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R25-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R26-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R27-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R28-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R29-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R30-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R7-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R8-Pad1)": [
+        "PCBway min 1 oz "
+      ],
+      "Net-(R9-Pad1)": [
         "PCBway min 1 oz "
       ]
     },

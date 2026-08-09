@@ -1100,7 +1100,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 67.31) (xy 123.19 67.31)
+			(xy 118.11 67.31) (xy 107.95 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1130,7 +1130,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 93.98) (xy 107.95 93.98)
+			(xy 90.17 93.98) (xy 92.71 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1160,7 +1160,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 58.42) (xy 107.95 58.42)
+			(xy 90.17 58.42) (xy 92.71 58.42)
 		)
 		(stroke
 			(width 0)
@@ -1170,7 +1170,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 85.09) (xy 107.95 85.09)
+			(xy 90.17 85.09) (xy 92.71 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1180,7 +1180,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 76.2) (xy 123.19 76.2)
+			(xy 118.11 76.2) (xy 107.95 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1190,7 +1190,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 49.53) (xy 107.95 49.53)
+			(xy 90.17 49.53) (xy 92.71 49.53)
 		)
 		(stroke
 			(width 0)
@@ -1200,7 +1200,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 85.09) (xy 130.81 85.09)
+			(xy 133.35 85.09) (xy 123.19 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1210,7 +1210,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 49.53) (xy 130.81 49.53)
+			(xy 133.35 49.53) (xy 123.19 49.53)
 		)
 		(stroke
 			(width 0)
@@ -1220,7 +1220,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 93.98) (xy 130.81 93.98)
+			(xy 133.35 93.98) (xy 123.19 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1230,7 +1230,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 93.98) (xy 123.19 93.98)
+			(xy 118.11 93.98) (xy 107.95 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1240,7 +1240,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 67.31) (xy 130.81 67.31)
+			(xy 133.35 67.31) (xy 123.19 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1260,7 +1260,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 58.42) (xy 130.81 58.42)
+			(xy 133.35 58.42) (xy 123.19 58.42)
 		)
 		(stroke
 			(width 0)
@@ -1270,7 +1270,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 58.42) (xy 123.19 58.42)
+			(xy 118.11 58.42) (xy 107.95 58.42)
 		)
 		(stroke
 			(width 0)
@@ -1290,7 +1290,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 76.2) (xy 107.95 76.2)
+			(xy 90.17 76.2) (xy 92.71 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1300,7 +1300,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 76.2) (xy 130.81 76.2)
+			(xy 133.35 76.2) (xy 123.19 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1320,7 +1320,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 85.09) (xy 123.19 85.09)
+			(xy 118.11 85.09) (xy 107.95 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1340,7 +1340,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 49.53) (xy 123.19 49.53)
+			(xy 118.11 49.53) (xy 107.95 49.53)
 		)
 		(stroke
 			(width 0)
@@ -1360,7 +1360,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 67.31) (xy 107.95 67.31)
+			(xy 90.17 67.31) (xy 92.71 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1370,7 +1370,7 @@
 	)
 	(hierarchical_label "LED4"
 		(shape input)
-		(at 105.41 76.2 180)
+		(at 90.17 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1381,7 +1381,7 @@
 	)
 	(hierarchical_label "LED1"
 		(shape input)
-		(at 105.41 49.53 180)
+		(at 90.17 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1392,7 +1392,7 @@
 	)
 	(hierarchical_label "LED6"
 		(shape input)
-		(at 105.41 93.98 180)
+		(at 90.17 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1403,7 +1403,7 @@
 	)
 	(hierarchical_label "LED2"
 		(shape input)
-		(at 105.41 58.42 180)
+		(at 90.17 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1414,7 +1414,7 @@
 	)
 	(hierarchical_label "LED3"
 		(shape input)
-		(at 105.41 67.31 180)
+		(at 90.17 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1425,7 +1425,7 @@
 	)
 	(hierarchical_label "LED5"
 		(shape input)
-		(at 105.41 85.09 180)
+		(at 90.17 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1433,6 +1433,426 @@
 			(justify right)
 		)
 		(uuid "dac8562e-1c30-40d3-94f4-6ce188352663")
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 110.49 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "13cee6f7-1efa-465c-95dc-e649a397ff31")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 111.1199 48.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -40.64 -24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 125.73 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "24a10ea8-9f65-4023-b130-aae19711b536")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 126.3599 57.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -25.4 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 110.49 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "316c24ac-fc2f-4c42-9b6a-ac6c29eef103")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 111.1199 84.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -40.64 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 109.22 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b3728c3-dd81-4356-9b8f-c53a03d69c55")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 109.8499 92.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -41.91 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 110.49 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "952e3e72-e1cc-40c4-81f9-6a4c0f495760")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 111.1199 75.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -40.64 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 125.6695 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae89700e-2cf8-4e5f-8620-d8546e28b402")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 126.2994 84.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -25.4605 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 125.73 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4455a8f-b5a1-426c-bec6-5735c358fcb1")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 126.3599 48.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -25.4 -24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 110.49 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "c05990bc-e8b4-4fed-94f1-6cff8aa707d2")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 111.1199 66.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -40.64 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 110.49 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "cea1cf86-d56c-41e3-a4d5-f50b486f86c5")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 111.1199 57.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -40.64 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 125.73 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6d30563-4e1c-473a-a5d9-3afbed684a57")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 126.3599 66.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -25.4 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 125.73 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0966236-1332-4f4e-b054-96d4bf5055fe")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 126.3599 92.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -25.4 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1)
+		(shape round)
+		(at 125.73 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb293574-bd58-426c-b437-4572cdc08430")
+		(property "Netclass" "PCBway min 1 oz "
+			(at 126.3599 75.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.25 0.25)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -25.4 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:LED_Small_Filled")
@@ -1527,7 +1947,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS04")
-		(at 115.57 76.2 0)
+		(at 100.33 76.2 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1538,7 +1958,7 @@
 		(fields_autoplaced yes)
 		(uuid "1a598765-1dbd-4286-9838-35a7d8d53010")
 		(property "Reference" "U2"
-			(at 115.57 67.31 0)
+			(at 100.33 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1548,7 +1968,7 @@
 			)
 		)
 		(property "Value" "74LS04"
-			(at 115.57 69.85 0)
+			(at 100.33 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1558,7 +1978,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 76.2 0)
+			(at 100.33 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1569,7 +1989,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
-			(at 115.57 76.2 0)
+			(at 100.33 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1580,7 +2000,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 76.2 0)
+			(at 100.33 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1743,7 +2163,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 128.27 85.09 90)
+		(at 120.65 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1754,7 +2174,7 @@
 		(fields_autoplaced yes)
 		(uuid "323f6a61-bce3-4e19-b9a3-3efd5fc8d064")
 		(property "Reference" "R19"
-			(at 128.27 80.01 90)
+			(at 120.65 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1764,7 +2184,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 128.27 82.55 90)
+			(at 120.65 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1774,7 +2194,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 128.27 85.09 0)
+			(at 120.65 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1785,7 +2205,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 85.09 0)
+			(at 120.65 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1796,7 +2216,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 85.09 0)
+			(at 120.65 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1834,7 +2254,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 128.27 49.53 90)
+		(at 120.65 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1845,7 +2265,7 @@
 		(fields_autoplaced yes)
 		(uuid "368f701a-d6d7-4d05-9156-fdd2ed5de6cb")
 		(property "Reference" "R7"
-			(at 128.27 44.45 90)
+			(at 120.65 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1855,7 +2275,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 128.27 46.99 90)
+			(at 120.65 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1865,7 +2285,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 128.27 49.53 0)
+			(at 120.65 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1876,7 +2296,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 49.53 0)
+			(at 120.65 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1887,7 +2307,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 49.53 0)
+			(at 120.65 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1925,7 +2345,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS04")
-		(at 115.57 58.42 0)
+		(at 100.33 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1936,7 +2356,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e6c023d-5333-4a37-b4b3-68d9d25a9ae0")
 		(property "Reference" "U2"
-			(at 115.57 49.53 0)
+			(at 100.33 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1946,7 +2366,7 @@
 			)
 		)
 		(property "Value" "74LS04"
-			(at 115.57 52.07 0)
+			(at 100.33 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1956,7 +2376,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SSOP-14_5.3x6.2mm_P0.65mm"
-			(at 115.57 58.42 0)
+			(at 100.33 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1967,7 +2387,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
-			(at 115.57 58.42 0)
+			(at 100.33 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1978,7 +2398,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 58.42 0)
+			(at 100.33 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2274,7 +2694,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 128.27 67.31 90)
+		(at 120.65 67.31 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2285,7 +2705,7 @@
 		(fields_autoplaced yes)
 		(uuid "5e618a6d-6314-4512-b02d-b6634e2f5a43")
 		(property "Reference" "R13"
-			(at 128.27 62.23 90)
+			(at 120.65 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2295,7 +2715,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 128.27 64.77 90)
+			(at 120.65 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2305,7 +2725,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 128.27 67.31 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2316,7 +2736,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 67.31 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2327,7 +2747,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 67.31 0)
+			(at 120.65 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2365,7 +2785,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 128.27 93.98 90)
+		(at 120.65 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2376,7 +2796,7 @@
 		(fields_autoplaced yes)
 		(uuid "654bcf74-383b-4f21-a6b5-1658bb165357")
 		(property "Reference" "R22"
-			(at 128.27 88.9 90)
+			(at 120.65 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2386,7 +2806,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 128.27 91.44 90)
+			(at 120.65 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2396,7 +2816,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 128.27 93.98 0)
+			(at 120.65 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2407,7 +2827,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 93.98 0)
+			(at 120.65 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2418,7 +2838,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 93.98 0)
+			(at 120.65 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2456,7 +2876,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS04")
-		(at 115.57 49.53 0)
+		(at 100.33 49.53 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2467,7 +2887,7 @@
 		(fields_autoplaced yes)
 		(uuid "75a550ad-281f-43d5-affd-8a01db39cbbf")
 		(property "Reference" "U2"
-			(at 115.57 40.64 0)
+			(at 100.33 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2477,7 +2897,7 @@
 			)
 		)
 		(property "Value" "74LS04"
-			(at 115.57 43.18 0)
+			(at 100.33 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2487,7 +2907,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 49.53 0)
+			(at 100.33 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2498,7 +2918,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
-			(at 115.57 49.53 0)
+			(at 100.33 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2509,7 +2929,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 49.53 0)
+			(at 100.33 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2583,7 +3003,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS04")
-		(at 115.57 93.98 0)
+		(at 100.33 93.98 0)
 		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2594,7 +3014,7 @@
 		(fields_autoplaced yes)
 		(uuid "90ecce3b-576c-4873-9f41-6e0981f90e83")
 		(property "Reference" "U2"
-			(at 115.57 100.33 0)
+			(at 100.33 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2604,7 +3024,7 @@
 			)
 		)
 		(property "Value" "74LS04"
-			(at 115.57 102.87 0)
+			(at 100.33 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2614,7 +3034,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 93.98 0)
+			(at 100.33 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2625,7 +3045,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
-			(at 115.57 93.98 0)
+			(at 100.33 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2636,7 +3056,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 93.98 0)
+			(at 100.33 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2710,7 +3130,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS04")
-		(at 115.57 85.09 0)
+		(at 100.33 85.09 0)
 		(unit 6)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2721,7 +3141,7 @@
 		(fields_autoplaced yes)
 		(uuid "90f739b0-8a85-4854-a960-1967138161dc")
 		(property "Reference" "U2"
-			(at 115.57 76.2 0)
+			(at 100.33 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2731,7 +3151,7 @@
 			)
 		)
 		(property "Value" "74LS04"
-			(at 115.57 78.74 0)
+			(at 100.33 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2741,7 +3161,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 85.09 0)
+			(at 100.33 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2752,7 +3172,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
-			(at 115.57 85.09 0)
+			(at 100.33 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2763,7 +3183,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 85.09 0)
+			(at 100.33 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3017,7 +3437,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 128.27 76.2 90)
+		(at 120.65 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3028,7 +3448,7 @@
 		(fields_autoplaced yes)
 		(uuid "b317c7b4-9514-40e1-bb91-fa51229fd082")
 		(property "Reference" "R16"
-			(at 128.27 71.12 90)
+			(at 120.65 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3038,7 +3458,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 128.27 73.66 90)
+			(at 120.65 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3048,7 +3468,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 128.27 76.2 0)
+			(at 120.65 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3059,7 +3479,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 76.2 0)
+			(at 120.65 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3070,7 +3490,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 76.2 0)
+			(at 120.65 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3290,7 +3710,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 128.27 58.42 90)
+		(at 120.65 58.42 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3301,7 +3721,7 @@
 		(fields_autoplaced yes)
 		(uuid "cfc774f7-becb-4c01-9342-94eda0b6adf4")
 		(property "Reference" "R10"
-			(at 128.27 53.34 90)
+			(at 120.65 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3311,7 +3731,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 128.27 55.88 90)
+			(at 120.65 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3321,7 +3741,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 128.27 58.42 0)
+			(at 120.65 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3332,7 +3752,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 58.42 0)
+			(at 120.65 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3343,7 +3763,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 58.42 0)
+			(at 120.65 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3381,7 +3801,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS04")
-		(at 115.57 67.31 0)
+		(at 100.33 67.31 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3392,7 +3812,7 @@
 		(fields_autoplaced yes)
 		(uuid "e73f409d-370b-4ea3-b6e0-e2449ddd7948")
 		(property "Reference" "U2"
-			(at 115.57 58.42 0)
+			(at 100.33 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3402,7 +3822,7 @@
 			)
 		)
 		(property "Value" "74LS04"
-			(at 115.57 60.96 0)
+			(at 100.33 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3412,7 +3832,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 67.31 0)
+			(at 100.33 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3423,7 +3843,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
-			(at 115.57 67.31 0)
+			(at 100.33 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3434,7 +3854,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 115.57 67.31 0)
+			(at 100.33 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

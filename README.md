@@ -6,13 +6,10 @@
 [![KiCAD](https://badgen.net/badge/icon/KiCAD?icon=kicad&label)](https://kicad.org/)
 <!-- removed as not used in this repo ![Fusion 360](https://badgen.net/badge/icon/FUSION%20360?icon=autodesk&label) -->
 
-</div>
-
-
 | [![By Ed Bowlby, NOAA/Olympic Coast NMS; NOAA/OAR/Office of Ocean Exploration - NOAA Photo Library, Public Domain](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Opisthoteuthis_californiana.jpg/250px-Opisthoteuthis_californiana.jpg)](https://commons.wikimedia.org/w/index.php?curid=11244142) | Breakout board for Labjack T7 |
 | ------------- |:-------------:|
 
-
+</div>
 
 
 Breakout board for Labjack T7
